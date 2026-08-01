@@ -1,0 +1,20 @@
+---
+title: "Post With Code"
+author: "Harlow Malloc"
+date: "2026-08-01"
+categories: [news, code, analysis]
+image: "image.jpg"
+---
+
+This is a post with executable code. If you are writing equations in $\LaTeX$ 
+it all works fine
+
+$$
+f(x, y) = \left(\frac{4x+2}{3y}\right)^2.
+$$
+
+```{r}
+a <- c(1,2,3,4,5,6)
+b <- a^2
+plot(a, b)
+```

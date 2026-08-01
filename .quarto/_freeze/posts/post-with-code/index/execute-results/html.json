@@ -1,0 +1,17 @@
+{
+  "hash": "0801af179f0cb9b9e043e0866eb5c696",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Post With Code\"\nauthor: \"Harlow Malloc\"\ndate: \"2026-08-01\"\ncategories: [news, code, analysis]\nimage: \"image.jpg\"\n---\n\nThis is a post with executable code. If you are writing equations in $\\LaTeX$ \nit all works fine\n\n$$\nf(x, y) = \\left(\\frac{4x+2}{3y}\\right)^2.\n$$\n\n\n::: {.cell}\n\n```{.r .cell-code}\na <- c(1,2,3,4,5,6)\nb <- a^2\nplot(a, b)\n```\n\n::: {.cell-output-display}\n![](index_files/figure-html/unnamed-chunk-1-1.png){width=672}\n:::\n:::\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
